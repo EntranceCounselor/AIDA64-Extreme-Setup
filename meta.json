@@ -1,0 +1,26 @@
+{
+  "repo": "aida64-extreme-setup",
+  "product": "AIDA64 Extreme",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "20-tier-1-1-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "aida64",
+    "aida64-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "system-info",
+    "benchmark",
+    "pc-optimization"
+  ],
+  "site": "mylunora.art",
+  "product_title": "AIDA64 Extreme Windows Setup",
+  "preview_image": "banner.png",
+  "product_key": "aida64"
+}
